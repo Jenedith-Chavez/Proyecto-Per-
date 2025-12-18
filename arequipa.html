@@ -1,0 +1,130 @@
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Departamentos del Perú</title>
+<style>
+  /* Fuente similar a Forte */
+  @import url('https://fonts.googleapis.com/css2?family=Chewy&display=swap');
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Chewy', cursive;
+    color: #000;
+  }
+
+  /* Sección principal */
+  .hero {
+    height: 100vh;
+    background: url('./IMG/arequipa.jpg') no-repeat center center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    position: relative;
+  }
+
+  .overlay {
+    position: absolute;
+    margin-bottom: 60px;
+    width: 100%;
+    background-color: rgba(90, 219, 141, 0.5);
+    padding: 20px;
+    text-align: center;
+  }
+
+  .overlay h1 {
+    font-size: 5em;
+    color: #000;
+    text-shadow: 2px 2px 5px rgba(255,255,255,0.8);
+  }
+
+  .escudo {
+    position: absolute;
+    margin-bottom: 95px;
+    right: 25px;
+    width: 220px;
+    filter: drop-shadow(0 0 12px rgb(61, 244, 33));
+    transition: transform 0.3s ease;
+  }
+
+  .escudo:hover {
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 20px rgba(246, 209, 73, 0.747));
+  }
+
+  .btn {
+    display: inline-block;
+    font-size: 30px;
+    margin-top: 10px;
+    background-color: red;
+    color: white;
+    width: 160px;
+    padding: 12px 15px;
+    border-radius: 25px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+
+  .btn:hover {
+    background-color: #c40000;
+  }
+
+  /* Sección del mapa e información */
+  .info {
+    height: 100vh;
+    background-color: #f9f9f9;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  iframe {
+    width: 80%;
+    height: 650px;
+    border: 3px solid #333;
+    border-radius: 15px;
+    margin-bottom: 30px;
+  }
+
+  @media (max-width: 768px) {
+    .overlay h1 {
+      font-size: 2em;
+    }
+    .escudo {
+      width: 80px;
+      bottom: 10px;
+      right: 10px;
+    }
+    iframe {
+      width: 95%;
+      height: 300px;
+    }
+  }
+</style>
+</head>
+<body>
+
+    <!-- Sección Principal -->
+    <section class="hero">
+        <div class="overlay">
+        <h1>Arequipa</h1>
+        <a href="#info" class="btn">Ver más</a>
+        </div>
+        <img src="./IMG/Escudo_arequipa.svg" alt="Escudo de Cañete" class="escudo">
+    </section>
+
+    <!-- Sección de Información -->
+    <section class="info" id="info">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30619.270460551506!2d-71.55961108158189!3d-16.404051346778076!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91424a487785b9b3%3A0xa3c4a612b9942036!2sArequipa!5e0!3m2!1ses!2spe!4v1765642460353!5m2!1ses!2spe" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+</body>
+</html>
